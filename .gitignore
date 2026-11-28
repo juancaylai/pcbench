@@ -1,0 +1,5 @@
+/target
+/.tools
+report.html
+report.json
+*.pdb
